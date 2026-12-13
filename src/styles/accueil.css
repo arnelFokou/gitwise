@@ -1,0 +1,199 @@
+.accueil {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--marge-page);
+}
+
+.accueil__entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding: 23px 0;
+}
+
+.accueil__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+}
+
+.accueil__lien {
+  color: var(--encre-douce);
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.accueil__lien:hover {
+  color: var(--accent);
+}
+
+.accueil__connexion {
+  min-height: 42px;
+  padding: 0 18px;
+  font-size: 15px;
+}
+
+.accroche {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 496px);
+  align-items: center;
+  gap: 64px;
+  padding: 48px 0 72px;
+}
+
+.accroche__titre {
+  max-width: 8em;
+  margin-top: 20px;
+  font-size: clamp(38px, 4.55vw, 58px);
+  line-height: 1.05;
+}
+
+.accroche__texte {
+  max-width: 520px;
+  margin-top: 24px;
+  color: var(--encre-douce);
+  font-size: 19px;
+}
+
+.accroche__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.accroche__actions .bouton {
+  min-height: 54px;
+  padding: 0 28px;
+  font-size: 17px;
+}
+
+.apercu {
+  padding: 28px;
+  border-radius: var(--rayon-carte);
+  background: var(--sombre);
+  color: var(--sur-sombre);
+}
+
+.apercu__titre {
+  color: var(--sur-sombre-discret);
+  font-family: var(--police-code);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.apercu__etapes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 0;
+  margin: 12px 0 14px;
+}
+
+.apercu__etapes li {
+  display: flex;
+  align-items: center;
+}
+
+/* Chaque flèche suit son étape et occupe l'espace restant */
+.apercu__etapes li:not(:last-child) {
+  flex: 1 0 auto;
+}
+
+.apercu__etapes li:not(:last-child)::after {
+  flex: 1;
+  padding: 0 8px;
+  content: '→' / '';
+  text-align: center;
+}
+
+.apercu__etape {
+  padding: 9px 8px;
+  border-radius: 8px;
+  background: var(--sombre-clair);
+  color: var(--sur-sombre-doux);
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.apercu__terminal {
+  padding: 12px 14px;
+  border-radius: var(--rayon-bouton);
+  background: var(--sombre-profond);
+}
+
+.apercu__terminal code {
+  font-family: var(--police-code);
+  font-size: 15px;
+}
+
+.apercu__terminal p {
+  color: var(--sur-sombre-resultat);
+  font-size: 13px;
+}
+
+.atouts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding-bottom: 83px;
+}
+
+.atout {
+  padding: 28px;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon-carte);
+  background: var(--surface);
+}
+
+.atout h2 {
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.atout p {
+  margin-top: 12px;
+  color: var(--encre-douce);
+}
+
+.accueil__pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 24px 0 22px;
+  border-top: 1px solid var(--bordure);
+  color: var(--texte-secondaire);
+  font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+  .accroche,
+  .atouts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .accroche {
+    gap: 48px;
+    padding: 40px 0 48px;
+  }
+
+  .atouts {
+    padding-bottom: 48px;
+  }
+}
+
+@media (max-width: 600px) {
+  .accueil__nav {
+    justify-content: space-between;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .accueil__connexion {
+    padding: 0 14px;
+  }
+}
