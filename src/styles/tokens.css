@@ -1,0 +1,58 @@
+:root {
+  /* Surfaces et textes */
+  --fond: #f7f6f2;
+  --surface: #ffffff;
+  --encre: #1e2430;
+  --encre-douce: #3a4150;
+  --texte-secondaire: #5b6372;
+  --bordure: #dcd9cf;
+  --bordure-bouton: #cfcbbf;
+  --fond-neutre: #f3f2ee;
+  --fond-badge: #efede6;
+
+  /* Accent */
+  --accent: #1f6f66;
+  --accent-fonce: #164f49;
+  --accent-clair: #e3f1ee;
+
+  /* Panneaux sombres */
+  --sombre: #1e2430;
+  --sombre-clair: #2a3142;
+  --sombre-profond: #141823;
+  --sur-sombre: #f7f6f2;
+  --sur-sombre-doux: #c9ced8;
+  --sur-sombre-discret: #9aa3b2;
+  --sur-sombre-resultat: #e8b86b;
+
+  /* États des fichiers */
+  --etat-modifie: #c77a12;
+  --etat-modifie-texte: #8a5a10; /* plus foncé, pour un contraste de 4,5:1 */
+  --etat-non-suivi: #8a8f98;
+  --etat-prepare: #2f6db5;
+  --etat-enregistre: #2e7d4f;
+
+  /* Polices */
+  --police-titre: 'Sora', system-ui, sans-serif;
+  --police-texte: 'Manrope', system-ui, sans-serif;
+  --police-code: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Formes et espacements */
+  --rayon-bouton: 10px;
+  --rayon-zone: 12px;
+  --rayon-carte: 16px;
+  --marge-page: 80px;
+  --marge-lecon: 32px;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --marge-page: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --marge-page: 20px;
+    --marge-lecon: 20px;
+  }
+}
